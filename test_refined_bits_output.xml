@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='utf-8'?>
+<book xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:ali="http://www.niso.org/schemas/ali/1.0/" xsi:noNamespaceSchemaLocation="https://jats.nlm.nih.gov/extensions/bits/2.1/xsd/BITS-book2-1.xsd" xml:lang="en">
+  <book-meta>
+    <book-id book-id-type="doi">10.4324/9781315110370</book-id>
+    <subj-group subj-group-type="bisac">
+      <compound-subject>
+        <compound-subject-part content-type="code">BISAC-EDU010000</compound-subject-part>
+        <compound-subject-part content-type="text">EDUCATION / Elementary</compound-subject-part>
+      </compound-subject>
+    </subj-group>
+    <book-title-group>
+      <book-title>Observation &amp; Assessment Made Simple</book-title>
+      <subtitle>A Practical Guide for Early Years and Primary Educators</subtitle>
+    </book-title-group>
+    <contrib-group>
+      <contrib contrib-type="author">
+        <name>
+          <surname>Devlin</surname>
+          <given-names>Anne</given-names>
+        </name>
+        <bio id="bio1" content-type="author">
+          <p><named-content content-type="bio-name">Anne Devlin</named-content> is the author of Observation &amp; Assessment Made Simple.</p>
+        </bio>
+      </contrib>
+    </contrib-group>
+    <pub-date>
+      <year>2017</year>
+    </pub-date>
+    <isbn publication-format="web">9781315110370</isbn>
+    <isbn publication-format="epub">9781138546523</isbn>
+    <isbn publication-format="print">9781138064973</isbn>
+    <publisher>
+      <publisher-name>Routledge</publisher-name>
+    </publisher>
+    <edition>1</edition>
+    <permissions>
+      <copyright-statement>© 2017 Anne Devlin</copyright-statement>
+      <copyright-year>2017</copyright-year>
+      <copyright-holder>Anne Devlin</copyright-holder>
+    </permissions>
+    <abstract abstract-type="blurb">
+      <p>This book provides a comprehensive guide to early years observation.</p>
+      <p>It is designed for practitioners and students alike.</p>
+    </abstract>
+    <kwd-group kwd-group-type="catchwords">
+      <kwd>Education</kwd>
+      <kwd>Early Years</kwd>
+      <kwd>Assessment</kwd>
+    </kwd-group>
+    <counts>
+      <book-fig-count count="12"/>
+      <book-table-count count="5"/>
+      <book-equation-count count="0"/>
+      <book-ref-count count="45"/>
+      <book-page-count count="150"/>
+    </counts>
+    <notes notes-type="imprint-page">
+      <sec sec-type="imprint-publication-data">
+        <p>First published 2017 by Routledge</p>
+      </sec>
+      <sec sec-type="imprint-publication-data">
+        <p>2 Park Square, Milton Park, Abingdon, Oxon OX14 4RN</p>
+      </sec>
+      <sec sec-type="imprint-publication-data">
+        <p>and by Routledge 711 Third Avenue, New York, NY 10017</p>
+      </sec>
+    </notes>
+    <notes notes-type="supplier">
+      <p>PDFToXML Pro</p>
+    </notes>
+  </book-meta>
+  <front-matter>
+    <notes notes-type="metadata">
+      <object-id pub-id-type="doi">10.4324/9781315110370-fm</object-id>
+    </notes>
+    <front-matter-part book-part-type="chapter" id="fm-chapter1">
+      <book-part-meta>
+        <title-group>
+          <title>Front Matter Content</title>
+        </title-group>
+      </book-part-meta>
+      <named-book-part-body>
+        <p><target target-type="page" id="page_7">7</target> Table of Contents Page Content</p>
+      </named-book-part-body>
+    </front-matter-part>
+  </front-matter>
+  <book-body>
+    <book-part book-part-type="chapter" id="chapter_1">
+      <book-part-meta>
+        <title-group>
+          <title>Main Body Content</title>
+        </title-group>
+      </book-part-meta>
+      <body>
+        <p><target target-type="page" id="page_1">1</target> Main chapter content starts here.</p>
+      </body>
+    </book-part>
+  </book-body>
+</book>

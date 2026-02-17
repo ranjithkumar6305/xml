@@ -1,0 +1,4 @@
+2026-02-16 17:00:20,406 - PDF2XML - ERROR - Failed to initialize TkinterDnD: can't find package tkdnd
+2026-02-16 17:04:11,890 - PDF2XML - INFO - TkinterDnD initialized version: 2.9.4
+2026-02-16 18:35:46,430 - PDF2XML - INFO - Successfully saved XML to test_bits_output.xml
+2026-02-16 18:47:00,270 - PDF2XML - INFO - Successfully saved XML to test_refined_bits_output.xml

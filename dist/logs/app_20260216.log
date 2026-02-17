@@ -1,0 +1,17 @@
+2026-02-16 17:09:17,119 - PDF2XML - INFO - TkinterDnD initialized version: 2.9.4
+2026-02-16 17:09:43,779 - PDF2XML - ERROR - Failed to process C:/Users/madur/Downloads/24031-2069f.pdf: All strings must be XML compatible: Unicode or ASCII, no NULL bytes or control characters
+2026-02-16 17:10:42,995 - PDF2XML - ERROR - Failed to process C:/Users/madur/Downloads/24031-2069f.pdf: All strings must be XML compatible: Unicode or ASCII, no NULL bytes or control characters
+2026-02-16 17:22:43,655 - PDF2XML - INFO - TkinterDnD initialized version: 2.9.4
+2026-02-16 17:23:00,903 - PDF2XML - INFO - Successfully saved XML to C:/Users/madur/Downloads/New folder\24031-2069f.xml
+2026-02-16 17:37:00,115 - PDF2XML - INFO - TkinterDnD initialized version: 2.9.4
+2026-02-16 17:37:31,611 - PDF2XML - INFO - Successfully saved XML to C:/Users/madur/Downloads/New folder\24031-2069f-Fullbook.xml
+2026-02-16 17:37:47,069 - PDF2XML - INFO - Successfully saved XML to C:/Users/madur/Downloads/New folder\24031-2069f-Fullbook.xml
+2026-02-16 17:43:48,751 - PDF2XML - INFO - Successfully saved XML to C:/Users/madur/Downloads/New folder\9781315110370-Fullbook.xml
+2026-02-16 17:55:59,987 - PDF2XML - INFO - TkinterDnD initialized version: 2.9.4
+2026-02-16 17:56:17,450 - PDF2XML - INFO - Successfully saved XML to C:/Users/madur/Downloads/New folder\9781315110370-Fullbook.xml
+2026-02-16 18:25:55,872 - PDF2XML - INFO - TkinterDnD initialized version: 2.9.4
+2026-02-16 18:26:12,430 - PDF2XML - INFO - Successfully saved XML to C:/Users/madur/Downloads/New folder\9781315110370-Fullbook.xml
+2026-02-16 18:41:15,681 - PDF2XML - INFO - TkinterDnD initialized version: 2.9.4
+2026-02-16 18:41:34,351 - PDF2XML - INFO - Successfully saved XML to C:/Users/madur/Downloads/New folder\9781315110370-Fullbook.xml
+2026-02-16 18:51:17,160 - PDF2XML - INFO - TkinterDnD initialized version: 2.9.4
+2026-02-16 18:51:35,993 - PDF2XML - INFO - Successfully saved XML to C:/Users/madur/Downloads/New folder\9781315110370-Fullbook.xml
